@@ -75,6 +75,8 @@ Each page below pairs its live dashboard screenshot with an exact **Position Map
 
 <p align="center">
   <!-- DRAG AND DROP PAGE 1 (Overview) SCREENSHOT ON THIS LINE IN GITHUB EDIT MODE -->
+  <img width="1223" height="696" alt="image" src="https://github.com/user-attachments/assets/879c602d-985d-468c-913c-87be19ea8fbb" />
+
 </p>
 
 | Position on Canvas | Visual / Control | Purpose |
@@ -94,6 +96,7 @@ Each page below pairs its live dashboard screenshot with an exact **Position Map
 
 <p align="center">
   <!-- DRAG AND DROP PAGE 2 (Product & Customer Analysis) SCREENSHOT ON THIS LINE IN GITHUB EDIT MODE -->
+  <img width="1230" height="702" alt="image" src="https://github.com/user-attachments/assets/b8acb496-303a-451c-9cdd-163a9bc173f5" />
 </p>
 
 | Position on Canvas | Visual / Control | Purpose |
@@ -111,6 +114,10 @@ Each page below pairs its live dashboard screenshot with an exact **Position Map
 
 <p align="center">
   <!-- DRAG AND DROP PAGE 3 (Regions & Shipping) SCREENSHOT ON THIS LINE IN GITHUB EDIT MODE -->
+  <img width="1227" height="697" alt="image" src="https://github.com/user-attachments/assets/2eeb2609-041a-426c-b71f-c9d792018d4d" />
+
+  
+
 </p>
 
 | Position on Canvas | Visual / Control | Purpose |
